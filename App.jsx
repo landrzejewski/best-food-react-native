@@ -47,6 +47,14 @@ const FoodStack = () => {
   );
 };
 
+const HomeTabIcon = ({color}) => (
+  <SparklesIcon color={color} fill={color} size={16} />
+);
+
+const CartTabIcon = ({color}) => (
+  <ShoppingCartIcon color={color} fill={color} size={16} />
+);
+
 const BottomTabs = () => {
   return (
     <Tab.Navigator>
@@ -55,18 +63,14 @@ const BottomTabs = () => {
         component={FoodStack}
         options={{
           headerShown: false,
-          tabBarIcon: ({color, size}) => (
-            <SparklesIcon color={color} fill={color} size={16} />
-          ),
+          tabBarIcon: HomeTabIcon,
         }}
       />
       <Tab.Screen
         name="Cart"
         component={CartScreen}
         options={{
-          tabBarIcon: ({color, size}) => (
-            <ShoppingCartIcon color={color} fill={color} size={16} />
-          ),
+          tabBarIcon: CartTabIcon,
         }}
       />
     </Tab.Navigator>
