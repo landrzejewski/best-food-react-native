@@ -4,21 +4,28 @@ import {CartContext} from '../store/CartContext';
 import {DISHES} from '../data/Data';
 import type {Dish} from '../models/Dish';
 
+type CartItemProps = {
+  dish: Dish;
+};
+
+const CartItem = ({dish}: CartItemProps) => {
+  return (
+    <View style={styles.cartItem}>
+      <Text>{dish.name}</Text>
+    </View>
+  );
+};
+
 const CartScreen = () => {
   const cart = useContext(CartContext);
   const dishesInCart = DISHES.filter(dish => cart.ids.includes(dish.id));
 
-  const CartItem = (dish: Dish) => {
-    return (
-      <View style={styles.cartItem}>
-        <Text>{dish.name}</Text>
-      </View>
-    );
-  };
-
   return (
     <View style={styles.container}>
-      <FlatList data={dishesInCart} renderItem={data => CartItem(data.item)} />
+      <FlatList
+        data={dishesInCart}
+        renderItem={data => <CartItem dish={data.item} />}
+      />
     </View>
   );
 };
