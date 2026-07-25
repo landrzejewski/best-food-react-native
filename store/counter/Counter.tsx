@@ -1,10 +1,11 @@
 import {Button, StyleSheet, Text, View} from 'react-native';
 import { decrement, increment, incrementAsync, incrementBy, selectCounter } from "./counterSlice";
 import {useSelector, useDispatch} from 'react-redux';
+import type {AppDispatch} from './store';
 
 const Counter = () => {
   const counter = useSelector(selectCounter);
-  const dispatch = useDispatch();
+  const dispatch = useDispatch<AppDispatch>();
 
   return (
     <View style={styles.container}>

@@ -1,7 +1,13 @@
 import {Platform, Pressable, StyleSheet, Text, View} from 'react-native';
 import { useNavigation } from "@react-navigation/native";
 
-const CategoryTile = ({title, color, onPress}) => {
+type CategoryTileProps = {
+  title: string;
+  color: string;
+  onPress: () => void;
+};
+
+const CategoryTile = ({title, color, onPress}: CategoryTileProps) => {
 
   // const navigation = useNavigation();
 

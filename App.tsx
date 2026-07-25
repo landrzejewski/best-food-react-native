@@ -14,9 +14,10 @@ import Counter from './store/counter/Counter';
 import {Provider} from 'react-redux';
 import store from './store/counter/store';
 import Hooks from "./store/Hooks";
+import type {RootStackParamList, RootTabParamList} from './models/Navigation';
 
-const Stack = createNativeStackNavigator();
-const Tab = createBottomTabNavigator();
+const Stack = createNativeStackNavigator<RootStackParamList>();
+const Tab = createBottomTabNavigator<RootTabParamList>();
 
 const FoodStack = () => {
   return (
@@ -80,7 +81,7 @@ const App = () => {
     try {
       const response = await axios.get(url);
       console.log(response.data);
-    } catch (e) {
+    } catch (e: any) {
       console.log('Fetch error: ' + e.status);
     }
   };

@@ -2,8 +2,15 @@ import React, { useLayoutEffect } from "react";
 import {FlatList, StyleSheet, Text, View} from 'react-native';
 import {DISHES} from '../data/Data';
 import DishCell from "../components/DishCell";
+import type {NativeStackScreenProps} from '@react-navigation/native-stack';
+import type {RootStackParamList} from '../models/Navigation';
 
-const DishesInCategory = ({navigation, route, name}) => {
+type DishesInCategoryProps = NativeStackScreenProps<
+  RootStackParamList,
+  'DishesInCategory'
+>;
+
+const DishesInCategory = ({navigation, route}: DishesInCategoryProps) => {
   const category = route.params.category;
   const dishesInCategory = DISHES.filter(
     dish => dish.categoryId === category.id,

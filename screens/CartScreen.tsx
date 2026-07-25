@@ -2,12 +2,13 @@ import React, {useContext} from 'react';
 import {FlatList, StyleSheet, Text, View} from 'react-native';
 import {CartContext} from '../store/CartContext';
 import {DISHES} from '../data/Data';
+import type {Dish} from '../models/Dish';
 
 const CartScreen = () => {
   const cart = useContext(CartContext);
   const dishesInCart = DISHES.filter(dish => cart.ids.includes(dish.id));
 
-  const CartItem = dish => {
+  const CartItem = (dish: Dish) => {
     return (
       <View style={styles.cartItem}>
         <Text>{dish.name}</Text>

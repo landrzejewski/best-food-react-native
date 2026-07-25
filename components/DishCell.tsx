@@ -7,10 +7,17 @@ import {
   Text,
   View,
 } from 'react-native';
+import type {ImageSourcePropType} from 'react-native';
 import {useContext} from 'react';
 import {CartContext} from '../store/CartContext';
 
-function DishCell({id, name, image}) {
+type DishCellProps = {
+  id: number;
+  name: string;
+  image: ImageSourcePropType;
+};
+
+function DishCell({id, name, image}: DishCellProps) {
   const cart = useContext(CartContext);
   const isInCart = cart.ids.includes(id);
 

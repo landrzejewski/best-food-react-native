@@ -2,8 +2,12 @@ import { Button, StyleSheet, Text, View } from "react-native";
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from "react";
 
 
+type NestedComponentProps = {
+  onPress: () => void;
+};
+
 // pozwala na nierenderowanie komponentu, jeśli jego props się nie zmieniły
-const NestedComponent = memo(({ onPress }) => {
+const NestedComponent = memo(({ onPress }: NestedComponentProps) => {
   console.log("Nested component");
   return <Button title="Test" onPress={onPress} />;
 });
@@ -76,7 +80,7 @@ const Hooks = () => {
 
   // prosta implementacja redux'a
 
-  const reducer = (state, action) => {
+  const reducer = (state: number, action: {type: string}): number => {
     switch (action.type) {
       case "increment":
         return state + 1;
