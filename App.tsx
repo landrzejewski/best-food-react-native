@@ -95,21 +95,21 @@ const App = () => {
   };
 
   return (
-    // <Hooks/>
+     <Hooks/>
 
     /*<Provider store={store}>
       <Counter />
     </Provider>*/
 
-    <SafeAreaView style={{flex: 1}}>
-      <Button title="Fetch" onPress={fetch} />
-    </SafeAreaView>
+    // <SafeAreaView style={{flex: 1}}>
+    //   <Button title="Fetch" onPress={fetch} />
+    // </SafeAreaView>
 
-   /*<NavigationContainer>
-      <CartContextProvider>
-        <BottomTabs />
-      </CartContextProvider>
-    </NavigationContainer>*/
+  //  <NavigationContainer>
+  //     <CartContextProvider>
+  //       <BottomTabs />
+  //     </CartContextProvider>
+  //   </NavigationContainer>
   );
 };
 
