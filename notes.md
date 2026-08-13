@@ -1,17 +1,14 @@
 # Nawigacja natywna (push)
 npm install @react-navigation/native
-npm install react-native-screens react-native-safe-area-context
+npx expo install react-native-screens react-native-safe-area-context
 npm install @react-navigation/native-stack
-npx pod-install
 
 # Nawigacja oparta o zakładki
 npm install @react-navigation/bottom-tabs
-npx pod-install
 
 # Ikony / obsługa svg
+npx expo install react-native-svg
 npm install react-native-heroicons
-npm install react-native-svg
-npx pod-install
 
 # Klient HTTP
 npm install axios

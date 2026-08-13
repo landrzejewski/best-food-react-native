@@ -1,97 +1,45 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# BestFood
 
-# Getting Started
+Aplikacja szkoleniowa napisana w [React Native](https://reactnative.dev) z użyciem [Expo](https://expo.dev) (managed workflow).
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Wymagania
 
-## Step 1: Start Metro
+- Node.js (>= 22.11.0)
+- Aplikacja [Expo Go](https://expo.dev/go) na telefonie (App Store / Google Play) — wersja zgodna z Expo SDK 57
+- Opcjonalnie: Xcode (symulator iOS) lub Android Studio (emulator Android)
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## Uruchomienie
 
-To start the Metro dev server, run the following command from the root of your React Native project:
-
-```sh
-# Using npm
-npm start
-
-# OR using Yarn
-yarn start
-```
-
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
+Instalacja zależności:
 
 ```sh
-# Using npm
-npm run android
-
-# OR using Yarn
-yarn android
+npm install
 ```
 
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Start serwera deweloperskiego:
 
 ```sh
-bundle install
+npx expo start
 ```
 
-Then, and every time you update your native dependencies, run:
+Następnie:
 
-```sh
-bundle exec pod install
-```
+- zeskanuj kod QR aplikacją **Expo Go** (Android: skaner w aplikacji, iOS: systemowy aparat), lub
+- naciśnij **i**, aby otworzyć symulator iOS, **a** dla emulatora Android,
+- **r** przeładowuje aplikację.
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+## Struktura
 
-```sh
-# Using npm
-npm run ios
+- `App.tsx` — komponent główny (warianty: hooki, nawigacja, Redux, axios)
+- `screens/` — ekrany aplikacji
+- `components/` — komponenty wielokrotnego użytku
+- `store/` — Context API i Redux Toolkit
+- `models/`, `data/`, `assets/` — typy, dane, obrazki
 
-# OR using Yarn
-yarn ios
-```
+Komendy instalacyjne użytych bibliotek znajdują się w pliku `notes.md`.
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+## Dodatkowe materiały
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- [Dokumentacja Expo](https://docs.expo.dev/)
+- [Dokumentacja React Native](https://reactnative.dev/docs/getting-started)
+- [React Navigation](https://reactnavigation.org/docs/getting-started)

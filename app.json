@@ -1,4 +1,15 @@
 {
-  "name": "BestFood",
-  "displayName": "BestFood"
+  "expo": {
+    "name": "BestFood",
+    "slug": "best-food",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.bestfood"
+    },
+    "android": {
+      "package": "com.bestfood"
+    }
+  }
 }

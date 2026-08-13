@@ -95,15 +95,15 @@ const App = () => {
   };
 
   return (
-    <Hooks/>
+    // <Hooks/>
 
     /*<Provider store={store}>
       <Counter />
     </Provider>*/
 
-    /*<SafeAreaView style={{flex: 1}}>
+    <SafeAreaView style={{flex: 1}}>
       <Button title="Fetch" onPress={fetch} />
-    </SafeAreaView>*/
+    </SafeAreaView>
 
    /*<NavigationContainer>
       <CartContextProvider>
